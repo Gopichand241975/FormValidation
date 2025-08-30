@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="form-section">
+    <h1>Create Account</h1>
+    <form id="userForm">
+      <div class="field">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Your name">
+        <small class="msg" id="nameMsg"></small>
+      </div>
+      <div class="field">
+        <label for="userEmail">Email</label>
+        <input type="text" id="userEmail" placeholder="example@mail.com">
+        <small class="msg" id="emailMsg"></small>
+      </div>
+      <div class="field">
+        <label for="pwd">Password</label>
+        <input type="password" id="pwd" placeholder="Enter password">
+        <small class="msg" id="pwdMsg"></small>
+      </div>
+      <div class="field">
+        <label for="rePwd">Confirm Password</label>
+        <input type="password" id="rePwd" placeholder="Re-enter password">
+        <small class="msg" id="rePwdMsg"></small>
+      </div>
+      <div class="field">
+        <label for="note">Message</label>
+        <textarea id="note" rows="3" placeholder="Write something..."></textarea>
+        <small class="msg" id="noteMsg"></small>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
